@@ -45,6 +45,9 @@ Visit http://localhost:3000 and check http://localhost:3001/api/health. Optional
 
 ## Before submitting
 
+Pull requests run the frontend and backend checks below independently on Node.js 22.
+The workflow installs locked dependencies and needs no deployment access or production credentials.
+
 From `frontend/`:
 
 ```sh
